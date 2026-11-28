@@ -2,6 +2,8 @@
 
 > A calm and minimal one-page HTML podcast website template with native audio, chapters, transcripts, and RSS.
 
+![CalmCast cover](preview/calmcast-cover.png)
+
 [Live Demo](https://awekhstudio.github.io/calmcast/) · [Repository](https://github.com/awekhstudio/calmcast)
 
 ## Overview
@@ -9,6 +11,12 @@
 CalmCast is a dependency-free, single-page HTML template for independent podcasts and audio shows. It includes a native `<audio>` player, chapter jump buttons, expandable transcripts, searchable episode archive, host bios, and static `rss.xml`.
 
 The included demo portrays **Slow Frequency**, a fictional fortnightly podcast. Replace the placeholder audio, episode notes, transcripts, and links before publishing.
+
+## Preview
+
+| Desktop | Mobile |
+| --- | --- |
+| ![CalmCast desktop preview](preview/calmcast-desktop.png) | ![CalmCast mobile preview](preview/calmcast-mobile.png) |
 
 ## Getting Started
 
