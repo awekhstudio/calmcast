@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://awekhstudio.github.io/calmcast/sitemap.xml

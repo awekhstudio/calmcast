@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#385243"/>
+  <circle cx="300" cy="300" r="220" fill="none" stroke="#f6f4ee" stroke-width="2" opacity="0.22"/>
+  <circle cx="300" cy="300" r="160" fill="none" stroke="#f6f4ee" stroke-width="2" opacity="0.38"/>
+  <circle cx="300" cy="300" r="100" fill="none" stroke="#f6f4ee" stroke-width="3" opacity="0.65"/>
+  <circle cx="300" cy="300" r="36" fill="#f6f4ee"/>
+  <text x="300" y="520" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#f6f4ee">Slow Frequency</text>
+</svg>

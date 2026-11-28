@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Slow Frequency</title>
+    <link>https://awekhstudio.github.io/calmcast/</link>
+    <description>A fortnightly podcast on independent software, quiet craft, and creative longevity.</description>
+    <language>en</language>
+    <item>
+      <title>Episode 24: Shipping small software that lasts ten years</title>
+      <link>https://awekhstudio.github.io/calmcast/#latest</link>
+      <guid>https://awekhstudio.github.io/calmcast/#ep-24</guid>
+      <pubDate>Tue, 21 Jul 2026 08:00:00 +0700</pubDate>
+      <description>Nadia Santoso and Arif Pratama discuss zero-dependency templates and calm product pacing.</description>
+    </item>
+  </channel>
+</rss>
